@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 373818de29790844eb1e46bdb98e470c, type: 3}
+  m_Name: Prefabs
+  m_EditorClassIdentifier: 
+  prefabs:
+  - name: Die Particle
+    usePool: 1
+    destroyAllInLevelChange: 0
+    prefabName: Die Particle
+  - name: Bullet
+    usePool: 1
+    destroyAllInLevelChange: 0
+    prefabName: Bullet
+  - name: Enemy 1
+    usePool: 0
+    destroyAllInLevelChange: 0
+    prefabName: Enemy 1
+  - name: Enemy 2
+    usePool: 0
+    destroyAllInLevelChange: 0
+    prefabName: Enemy 2
+  - name: Tower
+    usePool: 0
+    destroyAllInLevelChange: 0
+    prefabName: Tower
